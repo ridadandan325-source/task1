@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Forms Demo</title>
+</head>
+<body>
+
+  <h3>Fill in your information</h3>
+  <form>
+    <label>First name:<br>
+      <input type="text" name="first_name">
+    </label><br><br>
+
+    <label>Last name:<br>
+      <input type="text" name="last_name">
+    </label><br><br>
+
+    <label>Email:<br>
+      <input type="email" name="email">
+    </label><br><br>
+
+    <strong>Your Gender</strong><br>
+    <label><input type="radio" name="gender" value="male"> Male</label>
+    <label><input type="radio" name="gender" value="female"> Female</label><br><br>
+
+    <strong>Favorite subjects</strong><br>
+    <label><input type="checkbox" name="subj" value="C"> C</label>
+    <label><input type="checkbox" name="subj" value="C++"> C++</label>
+    <label><input type="checkbox" name="subj" value="PHP"> PHP</label>
+    <label><input type="checkbox" name="subj" value="SQL"> SQL</label><br><br>
+
+    <label>Your City:<br>
+      <select name="city">
+        <option value="" selected disabled>Choose city</option>
+        <option>Amman</option>
+        <option>Irbid</option>
+        <option>Zarqa</option>
+      </select>
+    </label><br><br>
+
+    <label>Upload Image:
+      <input type="file" name="avatar" accept="image/*">
+    </label><br><br>
+
+    <label>Write about yourself<br>
+      <textarea name="about" rows="3" cols="40"></textarea>
+    </label><br><br>
+
+    <button type="submit">Submit</button>
+  </form>
+
+  <hr>
+
+  <form>
+    <table>
+      <tr>
+        <td>Name:</td>
+        <td><input type="text" name="name" style="width:220px"></td>
+      </tr>
+      <tr>
+        <td>Address:</td>
+        <td><input type="text" name="address" style="width:220px"></td>
+      </tr>
+      <tr>
+        <td>City:</td>
+        <td><input type="text" name="city" style="width:140px"></td>
+      </tr>
+      <tr>
+        <td>State:</td>
+        <td><input type="text" name="state" style="width:100px"></td>
+      </tr>
+      <tr>
+        <td>Zip:</td>
+        <td><input type="text" name="zip" style="width:100px"></td>
+      </tr>
+      <tr>
+        <td>Magazine:</td>
+        <td>
+          <select name="magazine">
+            <option>Newsweek</option>
+            <option>Time</option>
+            <option>The Economist</option>
+          </select>
+        </td>
+      </tr>
+      <tr>
+        <td>Subscription:</td>
+        <td>
+          <label><input type="radio" name="sub" value="1" checked> 1 year</label>
+          <label><input type="radio" name="sub" value="2"> 2 years</label>
+        </td>
+      </tr>
+      <tr>
+        <td></td>
+        <td><button type="submit">Send Your Order</button></td>
+      </tr>
+    </table>
+  </form>
+
+</body>
+</html>
